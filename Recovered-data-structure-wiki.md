@@ -5,7 +5,7 @@ The output folder will contain one folder for each meeting with its name.
 ## Meeting
 Each meeting folder includes a variable number of files, depends on the types of data that are available for that meeting and the speakers participated.
 ### Topic Segmentation
-First and the one necessary thing for a meeting is the topic segmentation. if a meeting doesn't have any, no folder will be created for it. So every folder in the output, at least, contain two main files **conv_by_topic** and **topic_descriptions**.
+First and the one necessary thing for a meeting is the topic segmentation. if a meeting doesn't have any, no folder will be created for it. So every folder in the output, at least, contain one main files **conv_by_topic** and **topic_descriptions**.
 #### conv_by_topic
 This file simply contains the meeting description, segmented by topic and at the start of each line, its speaker is identified. different segments are separated by a blank line.
 #### topic_descriptions
